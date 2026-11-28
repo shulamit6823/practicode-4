@@ -1,7 +1,6 @@
 import axios from 'axios';
 
-const apiUrl = "http://localhost:5226"
-axios.defaults.baseURL = apiUrl;
+const apiUrl = process.env.REACT_APP_API_URL;
 
 axios.interceptors.request.use(config => {
   const token = localStorage.getItem('token');
